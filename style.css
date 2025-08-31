@@ -1,0 +1,140 @@
+*{margin: 0;
+padding: 0;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{background-image: url("wallpaper.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 1200px;
+    
+position: relative;
+background-size: cover;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: rgb(48, 2, 92);*/
+    height: 60px;
+    width: 100%;
+    background: linear-gradient(to right, blue,rgb(4, 4, 105));
+}
+
+.main h2{color: yellow;
+    margin-left: 20px;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 55px;
+
+}
+
+.main ul{
+    margin-right: 20px;
+    display: flex;
+    
+}
+.main ul button{
+    margin-left: 50px;
+    font-size: 20px;
+    background-color: transparent;
+    border: 1px solid white;
+    height: 25px;
+    align-self: center;
+    padding:  0 5px;
+    color: yellow;
+    opacity: 1.0;
+    border-radius: 5px;
+  
+}
+.main ul button:hover{
+    color: white;
+    opacity: 0.5;
+  
+}
+.main ul li{
+    margin-left: 80px;
+    list-style-type: none;
+    
+    
+}
+.main ul li a{
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 400;
+    line-height: 55px;
+    
+}
+.main ul li a:hover{
+  background-color: orange;
+padding: 20px;
+   
+    
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.info {
+    display: flex
+   
+}
+.image  {
+    position: absolute;
+    scale: 20%;
+    top: -400px;
+    right: -200px;
+    background-color:blue;
+    border-radius: 600px;
+    border: 20px solid white;
+    box-shadow: 5px 5px 10px 10px black;
+    opacity: 1.0;
+}
+.image:hover  {
+    position: absolute;
+    scale: 20%;
+    top: -400px;
+    right: -200px;
+    background-color:blue;
+    border-radius: 600px;
+    border: 20px solid white;
+    box-shadow: 5px 5px 10px 10px black;
+    opacity: 0.5;
+}
+.text{
+    font-size: 130%;
+    margin-left: 300px;
+    margin-top: 100px;
+    text-align: center;
+  
+}
+.text p a{
+    text-decoration: none;
+    color: blue;
+    border: 1px solid blue;
+    padding: 2px;
+    font-size: 90%;
+    border-radius: 5px;
+    line-height: 20px;
+
+   
+}
+.text p a:hover{
+    
+    color: yellow;
+    background-color: blue;
+    
+    
+
+   
+}
+.text h2{
+   color: blue;
+  font-weight: 800;
+  
+}
+   
+
+
+
